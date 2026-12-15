@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import json
 import math
+import os
 import sys
 import time
 import traceback
@@ -437,7 +438,7 @@ def main(run_dir: str):
         else:
             watch_every = max(1, min(10, total_steps // 20))
 
-            def watch(inputs, logits, step):
+            def watch(inputs, answer_logits, step):
                 """What the model is learning from right now: the real example in this batch, and how sure the model
                 was of each answer token. Written to the log for the 3D view; never affects training."""
                 try:
@@ -446,11 +447,10 @@ def main(run_dir: str):
                         ids = inputs["input_ids"][0, :n].tolist()
                         rid = watch_rows.get((n, tuple(ids[-24:])))
                         lab = inputs["labels"][0, 1:n]
-                        lg = logits[0, : n - 1].float()
                         mask = lab != -100
                         if not mask.any():
                             return
-                        logp = torch.log_softmax(lg[mask], -1)
+                        logp = torch.log_softmax(answer_logits.float(), -1)     # answer positions only
                         tgt = lab[mask]
                         p_ok = logp.gather(1, tgt[:, None])[:, 0].exp()
                         guess = logp.argmax(-1)
@@ -477,18 +477,45 @@ def main(run_dir: str):
                 except Exception:
                     pass
 
+            base_lm = model.get_base_model() if hasattr(model, "get_base_model") else model
+            body = getattr(base_lm, "model", None)
+            head = base_lm.get_output_embeddings() if hasattr(base_lm, "get_output_embeddings") else None
+            mcfg = getattr(base_lm.config, "get_text_config", lambda: base_lm.config)()
+            softcap = getattr(mcfg, "final_logit_softcapping", None)
+            # Only the answer is learned from, so only the answer positions need vocabulary scores. Computing them for
+            # every position (a 6,000-token benefit document x a 150,000-word vocabulary) needs 5-10 GB on its own.
+            answer_only = body is not None and head is not None and not hasattr(base_lm, "logit_scale") \
+                and os.environ.get("MEDTUNE_FULL_LOGITS") != "1"
+            log(event="info", message="Answer-only loss: vocabulary scores are computed for answer tokens only."
+                if answer_only else "Standard loss over the full sequence.")
+
             class WatchTrainer(Trainer):
                 seen = -1
 
                 def compute_loss(self, model, inputs, return_outputs=False, num_items_in_batch=None):
                     step = self.state.global_step
-                    if model.training and step % watch_every == 0 and step != self.seen:
+                    want = model.training and step % watch_every == 0 and step != self.seen
+                    if not answer_only:
+                        if want:
+                            self.seen = step
+                            loss, out = super().compute_loss(model, inputs, True, num_items_in_batch)
+                            with torch.no_grad():
+                                m0 = inputs["labels"][0, 1:] != -100
+                                watch(inputs, out.logits[0, :-1][m0].detach(), step)
+                            return (loss, out) if return_outputs else loss
+                        return super().compute_loss(model, inputs, return_outputs, num_items_in_batch)
+                    out = body(input_ids=inputs["input_ids"], attention_mask=inputs["attention_mask"], use_cache=False)
+                    tgt = inputs["labels"][:, 1:]
+                    m = tgt != -100
+                    logits = head(out.last_hidden_state[:, :-1][m]).float()          # [answer tokens, vocab]
+                    if softcap:
+                        logits = torch.tanh(logits / softcap) * softcap
+                    loss = torch.nn.functional.cross_entropy(logits, tgt[m], reduction="sum")
+                    loss = loss / (num_items_in_batch if num_items_in_batch else max(1, int(m.sum())))
+                    if want:
                         self.seen = step
-                        loss, out = super().compute_loss(model, inputs, True, num_items_in_batch)
-                        if getattr(out, "logits", None) is not None:
-                            watch(inputs, out.logits.detach(), step)
-                        return (loss, out) if return_outputs else loss
-                    return super().compute_loss(model, inputs, return_outputs, num_items_in_batch)
+                        watch(inputs, logits[: int(m[0].sum())].detach(), step)
+                    return (loss, {"logits": logits}) if return_outputs else loss
 
             trainer = WatchTrainer(model=model, args=args,
                               train_dataset=Dataset.from_list(train_tok),

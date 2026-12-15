@@ -20,6 +20,10 @@ if not TRITON_AVAILABLE:
 # standard PyTorch layers give the same results. Set USE_HUB_KERNELS=1 before starting the app to opt back in.
 _os.environ.setdefault("USE_HUB_KERNELS", "0")
 
+# Long documents allocate GPU memory in many different block sizes; letting PyTorch grow segments instead of
+# reserving fixed ones avoids "out of memory" errors caused by fragmentation rather than real shortage.
+_os.environ.setdefault("PYTORCH_CUDA_ALLOC_CONF", "expandable_segments:True")
+
 
 def triton_help(exc: BaseException, trace: str = "") -> str | None:
     """A plain-language fix when an error comes from missing or broken Triton, else None."""

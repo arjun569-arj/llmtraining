@@ -62,7 +62,8 @@ def _estimate(s: dict, load_4bit: bool, batch: int, seq_len: int, lora_r: int, g
     tokens = batch * seq_len
     per_layer = (2 if grad_ckpt else 18) * h * 2                  # bytes per token per layer
     acts = tokens * L * per_layer + tokens * h * 34               # + one recomputed layer when checkpointing
-    logits = tokens * V * 4 * 2                                   # fp32 logits and their gradient
+    # vocabulary scores are computed for answer tokens only (see train.py); answers are rarely over ~1,500 tokens
+    logits = batch * min(seq_len, 1536) * V * 4 * 3               # fp32 scores, softmax and gradient
     total = (weights + lora_state + acts + logits) / 1e9 + 0.9      # CUDA context / allocator overhead
     return {"total": round(total, 1), "weights": round(weights / 1e9, 1), "activations": round((acts + logits) / 1e9, 1),
             "params_b": round(P / 1e9, 2), "params_label": f"{P / 1e9:.1f}B" if P >= 1e8 else f"{P / 1e6:.0f}M" if P >= 1e6 else f"{P / 1e3:.0f}K",
@@ -107,11 +108,11 @@ def recommend(model_id: str, data_dir: str | Path | None, device: dict, bnb: boo
         if vram is None:
             batch = 2
             break
-        if estimate_gb(model_id, use4, b, seq)["total"] <= 0.8 * vram:
+        if estimate_gb(model_id, use4, b, seq)["total"] <= 0.75 * vram:
             batch = b
             break
     else:
-        while seq > 512 and estimate_gb(model_id, use4, 1, seq)["total"] > 0.8 * vram:
+        while seq > 512 and estimate_gb(model_id, use4, 1, seq)["total"] > 0.75 * vram:
             seq //= 2
     accum = max(1, 16 // batch)
     n = prof["n"]

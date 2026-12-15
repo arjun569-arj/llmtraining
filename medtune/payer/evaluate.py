@@ -96,6 +96,7 @@ def run(run_dir: str | Path, home: Path, n: int | None = None, include_base: boo
         for it in items:
             for mode in out:
                 r = t.translate(system, it["name"], it["text"], use_adapter=(mode == "tuned"))
+                r["flags"].pop("_document", None)
                 unsupported = sum(1 for e in evidence.check(system, r["config"], it["text"]).values() if not e["found"])
                 out[mode].append({"id": it["id"], "name": it["name"], "expected": it["config"], "got": r["config"],
                                   "flags": r["flags"], "first_pass_ok": r["first_pass_ok"], "seconds": r["seconds"],

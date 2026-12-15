@@ -40,6 +40,7 @@ def create_set(home: Path, name: str, system: dict, run: str, docs: list[dict], 
     items = []
     for i, d in enumerate(docs):
         r = translator.translate(system, d["name"], d["text"])
+        r["flags"].pop("_document", None)
         items.append({"i": i, "doc_id": d["id"], "name": d["name"], "text": d["text"], "model": r["config"],
                       "flags": r["flags"], "corrected": None, "changed": [], "reviewer": None, "reviewed_at": None,
                       "note": ""})

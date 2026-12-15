@@ -62,6 +62,24 @@ def build(STATE: dict, HOME: Path, RUNS_DIR: Path, DATASETS_DIR: Path, slug):
         STATE["payer_tr"] = (run, t)
         return t
 
+    def doc_text(system, d):
+        """The part of a document the model was trained to read: for CMS plans, the SBC's cost-sharing pages."""
+        if system == cms.SYSTEM and d.get("pages"):
+            return cms.sbc_text(d["pages"])
+        return d["text"]
+
+    def model_error(e):
+        import traceback
+        traceback.print_exc()                    # full details in the app log (medtunectl logs)
+        msg = f"{type(e).__name__}: {e}"
+        if "out of memory" in msg.lower():
+            if STATE.get("payer_tr"):
+                STATE["payer_tr"][1].close()
+                STATE["payer_tr"] = None
+            return ("The GPU ran out of memory while writing the configuration. Check nothing else is using it "
+                    "(training, or a model loaded in 4 · Chat), then try again. Details: " + msg[:300])
+        return "Translation failed. " + msg[:500] + " (full details: medtunectl logs)"
+
     def busy_check():
         if STATE["proc"] and STATE["proc"].poll() is None:
             raise gr.Error(f"'{STATE['run']}' is training on the GPU. Wait for it to finish or stop it first.")
@@ -304,21 +322,27 @@ def build(STATE: dict, HOME: Path, RUNS_DIR: Path, DATASETS_DIR: Path, slug):
         if rs != system:
             raise gr.Error(f"That adapter was trained for {rs}, not {system}.")
         if file:
-            d = store.add_document(HOME, path_of(file), user, bool(do_redact))
-            name, body = d["name"], d["text"]
+            try:
+                d = store.add_document(HOME, path_of(file), user, bool(do_redact))
+            except Exception as e:
+                raise gr.Error(f"Could not read this document: {e}")
+            name, body = d["name"], doc_text(system, d)
         elif text and text.strip():
             body, _, _ = redact.redact(text) if do_redact else (text, {}, [])
             name = "pasted text"
         elif doc_id:
             d = store.get_document(HOME, doc_id)
-            name, body = d["name"], d["text"]
+            name, body = d["name"], doc_text(system, d)
         else:
             raise gr.Error("Upload a document, choose one already uploaded, or paste its text.")
         s = schema.get_system(HOME, system)
         progress(0.15, desc="Loading the adapter")
-        tr = translator_for(run)
-        progress(0.4, desc="Writing the configuration")
-        r = tr.translate(s, name, body)
+        try:
+            tr = translator_for(run)
+            progress(0.4, desc="Writing the configuration (about a minute for a long document)")
+            r = tr.translate(s, name, body)
+        except Exception as e:
+            raise gr.Error(model_error(e))
         audit.log(HOME, user, "payer.translate", name, system=system, run=run, seconds=r["seconds"],
                   flagged=len([v for v in r["flags"].values() if not v.startswith("filled")]))
         ev = evidence.check(s, r["config"], body)
@@ -328,12 +352,15 @@ def build(STATE: dict, HOME: Path, RUNS_DIR: Path, DATASETS_DIR: Path, slug):
         rows = [{"Field": f["key"], "Label": f["label"], "Value": schema.display(f, r["config"].get(f["key"])),
                  "Note": r["flags"].get(f["key"], ""), "Found in document": evidence_cell(ev.get(f["key"]))}
                 for f in s["fields"]]
+        cut_note = r["flags"].pop("_document", "")
         flagged = [k for k, v in r["flags"].items() if not v.startswith("filled") or "not found" in v]
         head = (f"**{name}** → {s.get('title')} with adapter `{run}` in {r['seconds']} s. "
                 + ("Every field was written in the first pass." if r["first_pass_ok"] else
                    f"{sum(1 for v in r['flags'].values() if v.startswith('filled'))} fields were filled in a second pass.")
                 + (f" **{len(flagged)} fields need a person to check:** {', '.join(flagged[:8])}." if flagged else
-                   " No field is flagged; an analyst still reviews it before loading."))
+                   " No field is flagged; an analyst still reviews it before loading.")
+                + (f"\n\n**Note:** the {cut_note}. Values from later pages may be missing; train with a longer max "
+                   "sequence length to read whole documents." if cut_note else ""))
         stem = slug(Path(name).stem)[:40] or "document"
         out = HOME / "payer" / "exports"
         out.mkdir(parents=True, exist_ok=True)
@@ -354,7 +381,7 @@ def build(STATE: dict, HOME: Path, RUNS_DIR: Path, DATASETS_DIR: Path, slug):
         if src == "uploaded":
             if not doc_ids:
                 raise gr.Error("Choose the documents to review.")
-            docs = [store.get_document(HOME, i) for i in doc_ids]
+            docs = [{**d, "text": doc_text(system, d)} for d in (store.get_document(HOME, i) for i in doc_ids)]
         else:
             _, data_dir = registry.system_of_run(RUNS_DIR / run)
             docs = [json.loads(l) for l in (data_dir / "eval_config.jsonl").read_text(encoding="utf-8").split("\n")
