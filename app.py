@@ -27,6 +27,7 @@ import pandas as pd
 from medtune.data import DEFAULT_SYSTEM_PROMPT, PUBLIC_DATASETS, BuildConfig, build_dataset, read_jsonl
 from medtune.modeling import BASE_MODELS, bnb_available, device_info
 from medtune import access, audit
+from medtune.downloads import deliver
 import ui_render
 
 ROOT = Path(__file__).resolve().parent
@@ -319,7 +320,7 @@ def export_adapter(run, request: gr.Request = None):
         raise gr.Error("Choose a finished run.")
     out = zip_folder(RUNS_DIR / run / "adapter")
     audit.log(HOME, user, "export.adapter", run)
-    return str(out)
+    return deliver(out)
 
 
 def make_report(run, owner, users, approval, approved_by, intended_use, out_of_scope, limitations,
@@ -339,7 +340,7 @@ def make_report(run, owner, users, approval, approved_by, intended_use, out_of_s
     import html as _h
     frame = (f'<iframe srcdoc="{_h.escape(page)}" style="width:100%;height:900px;border:1px solid #DDE3E7;'
              f'border-radius:6px;background:#E9EDF0" title="Report card preview"></iframe>')
-    return str(path), frame
+    return deliver(path), frame
 
 
 def export_ollama(run, name, quant, progress=gr.Progress(), request: gr.Request = None):

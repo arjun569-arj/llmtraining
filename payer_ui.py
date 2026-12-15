@@ -19,6 +19,7 @@ import pandas as pd
 
 import payer_render as PR
 from medtune import access, audit
+from medtune.downloads import deliver
 from medtune.payer import evaluate as pe
 from medtune.payer import cms, evidence, redact, registry, review, schema, store
 from medtune.payer import report as preport
@@ -126,7 +127,7 @@ def build(STATE: dict, HOME: Path, RUNS_DIR: Path, DATASETS_DIR: Path, slug):
         p = HOME / "payer" / "system_fields_template.csv"
         p.parent.mkdir(parents=True, exist_ok=True)
         p.write_text(schema.TEMPLATE_CSV, encoding="utf-8")
-        return str(p)
+        return deliver(p)
 
     # ------------------------------------------------------------------ documents and pairs
     def do_import(system, docs, configs, do_redact, request: gr.Request = None):
@@ -369,7 +370,7 @@ def build(STATE: dict, HOME: Path, RUNS_DIR: Path, DATASETS_DIR: Path, slug):
                                   "config": json.loads(store.config_json(s, r["config"])), "flags": r["flags"]},
                                  indent=2, ensure_ascii=False), encoding="utf-8")
         pd.DataFrame(rows).to_csv(cp, index=False)
-        return head, body, pd.DataFrame(rows), [str(jp), str(cp)]
+        return head, body, pd.DataFrame(rows), [deliver(jp), deliver(cp)]
 
     # ------------------------------------------------------------------ review
     def create_batch(name, system, run, src, doc_ids, n_test, progress=gr.Progress(), request: gr.Request = None):
@@ -542,7 +543,7 @@ def build(STATE: dict, HOME: Path, RUNS_DIR: Path, DATASETS_DIR: Path, slug):
         audit.log(HOME, user, "export.payer_report_card", run, approval=approval)
         frame = (f'<iframe srcdoc="{html.escape(page)}" style="width:100%;height:900px;border:1px solid #DDE3E7;'
                  f'border-radius:6px" title="Report card preview"></iframe>')
-        return str(path), frame
+        return deliver(path), frame
 
     def adapters_table():
         rows = registry.list_adapters(HOME, RUNS_DIR)

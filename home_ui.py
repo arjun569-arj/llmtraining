@@ -8,6 +8,7 @@ import pandas as pd
 
 import ui_render
 from medtune import access, audit
+from medtune.downloads import deliver
 from medtune import workspace as ws
 
 
@@ -60,7 +61,7 @@ def build(HOME: Path, list_datasets, header_fn):
                             "Details": ", ".join(f"{k}={v}" for k, v in r["details"].items())} for r in rows])
         path = HOME / "audit" / "audit_export.csv"
         path.write_text(audit.to_csv(rows), encoding="utf-8")
-        return (("✅ " if ok else "⚠️ ") + msg + f" Showing the latest {len(rows)}."), df, str(path)
+        return (("✅ " if ok else "⚠️ ") + msg + f" Showing the latest {len(rows)}."), df, deliver(path)
 
     with gr.Row():
         pick = gr.Dropdown([], allow_custom_value=True, label="Model", scale=3)

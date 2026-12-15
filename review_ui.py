@@ -12,6 +12,8 @@ from pathlib import Path
 import gradio as gr
 import pandas as pd
 
+from medtune.downloads import deliver
+
 import ui_render
 from medtune import feedback as fb
 
@@ -153,7 +155,7 @@ def build(STATE: dict, HOME: Path, RUNS_DIR: Path, DATASETS_DIR: Path, list_runs
                 f"answers**. Retraining continues from **{', '.join(runs)}**.")
         if len(runs) > 1:
             plan = "The selected sets review different runs. Pick sets from one run to retrain."
-        return ui_render.review_html(st), flagged, str(csv_path), plan
+        return ui_render.review_html(st), flagged, deliver(csv_path), plan
 
     def improve(sets, method, name, lr, epochs):
         if STATE["proc"] and STATE["proc"].poll() is None:
