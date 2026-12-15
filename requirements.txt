@@ -7,5 +7,6 @@ gradio>=6.0
 pandas
 pypdf>=4.0
 python-docx>=1.1
+requests
 # 4-bit QLoRA on NVIDIA GPUs (Linux, Windows, Colab). Not used on macOS.
 bitsandbytes>=0.46; sys_platform != "darwin"   # 0.46+ includes Blackwell (RTX 50xx, B200)
