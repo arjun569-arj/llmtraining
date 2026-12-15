@@ -1,0 +1,28 @@
+Example Health Plan
+SCHEDULE OF BENEFITS
+Group: Redstone Printing
+Plan: Platinum HMO 750 (HMO)
+Coverage period: 01/01/2027 - 12/31/2027
+
+PLAN PROVISIONS
+Product type ........ HMO
+Calendar year deductible (in-network) ........ $750 per person / $1,500 per family (non-embedded)
+Out-of-pocket maximum (in-network) ........ $4,000 / $8,000
+Plan coinsurance ........ Member pays 30% in-network; no out-of-network benefits
+
+COVERED SERVICES (in-network member cost share)
+Primary Care Physician office visit ........ $25 copay per visit
+Specialist office visit ........ $75 copay/visit; deductible does not apply
+Urgent care center visit ........ $100 copay per visit
+Emergency room services ........ $500 copay per visit, deductible does not apply
+Inpatient hospital services ........ 30% coinsurance after deductible [Prior authorization required.]
+Outpatient surgical services ........ 30% coinsurance (after deductible) [Prior authorization required.]
+Advanced imaging (MRI, CT, PET) ........ $300 copay (after deductible) [Prior authorization required.]
+Laboratory services ........ $10 copay per visit, deductible does not apply
+Behavioral health office visit ........ $25 copay
+Outpatient physical therapy ........ $30 copay; deductible does not apply [Preauthorization is required. Limited to 60 visits per year.]
+Spinal manipulation (chiropractic) ........ $40 copay per visit; deductible does not apply [Coverage is limited to 30 visits per calendar year.]
+Tier 1 generic prescription drugs ........ $20 copay (deductible waived)
+Tier 2 preferred brand drugs ........ $40 copay/fill; deductible does not apply
+
+Out-of-network services: not covered except emergencies.

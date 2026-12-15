@@ -1,0 +1,3196 @@
+[
+ {
+  "data": {
+   "text": "Primary care visit to treat an injury or illness | $25 copay/visit; deductible does not apply | 40% coinsurance | None"
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 0,
+       "end": 48,
+       "text": "Primary care visit to treat an injury or illness",
+       "labels": [
+        "SERVICE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 51,
+       "end": 54,
+       "text": "$25",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 55,
+       "end": 66,
+       "text": "copay/visit",
+       "labels": [
+        "COST_TYPE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 68,
+       "end": 93,
+       "text": "deductible does not apply",
+       "labels": [
+        "DEDUCTIBLE_RULE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 96,
+       "end": 99,
+       "text": "40%",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 100,
+       "end": 111,
+       "text": "coinsurance",
+       "labels": [
+        "COST_TYPE"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "text": "Specialist office visit: $50 copay after deductible. Prior authorization required."
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 0,
+       "end": 23,
+       "text": "Specialist office visit",
+       "labels": [
+        "SERVICE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 25,
+       "end": 28,
+       "text": "$50",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 29,
+       "end": 34,
+       "text": "copay",
+       "labels": [
+        "COST_TYPE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 35,
+       "end": 51,
+       "text": "after deductible",
+       "labels": [
+        "DEDUCTIBLE_RULE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 53,
+       "end": 81,
+       "text": "Prior authorization required",
+       "labels": [
+        "PRIOR_AUTH"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "text": "Emergency room services ........ $250 copay (deductible waived)"
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 0,
+       "end": 23,
+       "text": "Emergency room services",
+       "labels": [
+        "SERVICE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 33,
+       "end": 37,
+       "text": "$250",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 38,
+       "end": 43,
+       "text": "copay",
+       "labels": [
+        "COST_TYPE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 45,
+       "end": 62,
+       "text": "deductible waived",
+       "labels": [
+        "DEDUCTIBLE_RULE"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "text": "Inpatient hospital services ........ 20% coinsurance after deductible [Prior authorization required.]"
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 0,
+       "end": 27,
+       "text": "Inpatient hospital services",
+       "labels": [
+        "SERVICE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 37,
+       "end": 40,
+       "text": "20%",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 41,
+       "end": 52,
+       "text": "coinsurance",
+       "labels": [
+        "COST_TYPE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 53,
+       "end": 69,
+       "text": "after deductible",
+       "labels": [
+        "DEDUCTIBLE_RULE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 71,
+       "end": 99,
+       "text": "Prior authorization required",
+       "labels": [
+        "PRIOR_AUTH"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "text": "Advanced imaging (MRI, CT, PET): $200 copay per visit; deductible does not apply. Preauthorization is required."
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 0,
+       "end": 31,
+       "text": "Advanced imaging (MRI, CT, PET)",
+       "labels": [
+        "SERVICE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 33,
+       "end": 37,
+       "text": "$200",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 38,
+       "end": 43,
+       "text": "copay",
+       "labels": [
+        "COST_TYPE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 55,
+       "end": 80,
+       "text": "deductible does not apply",
+       "labels": [
+        "DEDUCTIBLE_RULE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 82,
+       "end": 110,
+       "text": "Preauthorization is required",
+       "labels": [
+        "PRIOR_AUTH"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "text": "Outpatient physical therapy ........ $40 copay per visit [Limited to 30 visits per year.]"
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 0,
+       "end": 27,
+       "text": "Outpatient physical therapy",
+       "labels": [
+        "SERVICE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 37,
+       "end": 40,
+       "text": "$40",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 41,
+       "end": 46,
+       "text": "copay",
+       "labels": [
+        "COST_TYPE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 69,
+       "end": 87,
+       "text": "30 visits per year",
+       "labels": [
+        "LIMIT"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "text": "Chiropractic care: $35 copay. Coverage is limited to 20 visits per calendar year."
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 0,
+       "end": 17,
+       "text": "Chiropractic care",
+       "labels": [
+        "SERVICE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 19,
+       "end": 22,
+       "text": "$35",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 23,
+       "end": 28,
+       "text": "copay",
+       "labels": [
+        "COST_TYPE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 53,
+       "end": 80,
+       "text": "20 visits per calendar year",
+       "labels": [
+        "LIMIT"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "text": "Tier 1 generic prescription drugs: $10 copay per prescription."
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 0,
+       "end": 33,
+       "text": "Tier 1 generic prescription drugs",
+       "labels": [
+        "SERVICE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 35,
+       "end": 38,
+       "text": "$10",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 39,
+       "end": 44,
+       "text": "copay",
+       "labels": [
+        "COST_TYPE"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "text": "Preferred brand drugs (Tier 2) | $40 copay/fill | 50% coinsurance | None"
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 0,
+       "end": 30,
+       "text": "Preferred brand drugs (Tier 2)",
+       "labels": [
+        "SERVICE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 33,
+       "end": 36,
+       "text": "$40",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 37,
+       "end": 47,
+       "text": "copay/fill",
+       "labels": [
+        "COST_TYPE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 50,
+       "end": 53,
+       "text": "50%",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 54,
+       "end": 65,
+       "text": "coinsurance",
+       "labels": [
+        "COST_TYPE"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "text": "Lab and blood work: $0 copay."
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 0,
+       "end": 18,
+       "text": "Lab and blood work",
+       "labels": [
+        "SERVICE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 20,
+       "end": 22,
+       "text": "$0",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 23,
+       "end": 28,
+       "text": "copay",
+       "labels": [
+        "COST_TYPE"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "text": "Urgent care center visit: $75 copay; deductible does not apply."
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 0,
+       "end": 24,
+       "text": "Urgent care center visit",
+       "labels": [
+        "SERVICE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 26,
+       "end": 29,
+       "text": "$75",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 30,
+       "end": 35,
+       "text": "copay",
+       "labels": [
+        "COST_TYPE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 37,
+       "end": 62,
+       "text": "deductible does not apply",
+       "labels": [
+        "DEDUCTIBLE_RULE"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "text": "Calendar year deductible (in-network) ........ $1,500 per person / $3,000 per family (embedded)"
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 0,
+       "end": 24,
+       "text": "Calendar year deductible",
+       "labels": [
+        "ACCUMULATOR"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 26,
+       "end": 36,
+       "text": "in-network",
+       "labels": [
+        "NETWORK"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 47,
+       "end": 53,
+       "text": "$1,500",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 54,
+       "end": 64,
+       "text": "per person",
+       "labels": [
+        "COVERAGE_LEVEL"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 67,
+       "end": 73,
+       "text": "$3,000",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 74,
+       "end": 84,
+       "text": "per family",
+       "labels": [
+        "COVERAGE_LEVEL"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "text": "Out-of-pocket maximum (in-network) ........ $6,000 / $12,000"
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 0,
+       "end": 21,
+       "text": "Out-of-pocket maximum",
+       "labels": [
+        "ACCUMULATOR"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 23,
+       "end": 33,
+       "text": "in-network",
+       "labels": [
+        "NETWORK"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 44,
+       "end": 50,
+       "text": "$6,000",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 53,
+       "end": 60,
+       "text": "$12,000",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "text": "What is the overall deductible? | $2,000 individual / $4,000 family for network providers; $4,000 individual / $8,000 family for out-of-network providers."
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 20,
+       "end": 30,
+       "text": "deductible",
+       "labels": [
+        "ACCUMULATOR"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 34,
+       "end": 40,
+       "text": "$2,000",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 41,
+       "end": 51,
+       "text": "individual",
+       "labels": [
+        "COVERAGE_LEVEL"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 54,
+       "end": 60,
+       "text": "$4,000",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 61,
+       "end": 67,
+       "text": "family",
+       "labels": [
+        "COVERAGE_LEVEL"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 72,
+       "end": 89,
+       "text": "network providers",
+       "labels": [
+        "NETWORK"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 91,
+       "end": 97,
+       "text": "$4,000",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 98,
+       "end": 108,
+       "text": "individual",
+       "labels": [
+        "COVERAGE_LEVEL"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 111,
+       "end": 117,
+       "text": "$8,000",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 118,
+       "end": 124,
+       "text": "family",
+       "labels": [
+        "COVERAGE_LEVEL"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 129,
+       "end": 153,
+       "text": "out-of-network providers",
+       "labels": [
+        "NETWORK"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "text": "What is the out-of-pocket limit for this plan? | $7,500 individual / $15,000 family for network providers."
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 12,
+       "end": 31,
+       "text": "out-of-pocket limit",
+       "labels": [
+        "ACCUMULATOR"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 49,
+       "end": 55,
+       "text": "$7,500",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 56,
+       "end": 66,
+       "text": "individual",
+       "labels": [
+        "COVERAGE_LEVEL"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 69,
+       "end": 76,
+       "text": "$15,000",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 77,
+       "end": 83,
+       "text": "family",
+       "labels": [
+        "COVERAGE_LEVEL"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 88,
+       "end": 105,
+       "text": "network providers",
+       "labels": [
+        "NETWORK"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "text": "Plan coinsurance ........ Member pays 20% in-network, 50% out-of-network"
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 5,
+       "end": 16,
+       "text": "coinsurance",
+       "labels": [
+        "COST_TYPE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 38,
+       "end": 41,
+       "text": "20%",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 42,
+       "end": 52,
+       "text": "in-network",
+       "labels": [
+        "NETWORK"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 54,
+       "end": 57,
+       "text": "50%",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 58,
+       "end": 72,
+       "text": "out-of-network",
+       "labels": [
+        "NETWORK"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "text": "Out-of-network services: not covered except emergencies."
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 0,
+       "end": 14,
+       "text": "Out-of-network",
+       "labels": [
+        "NETWORK"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 25,
+       "end": 36,
+       "text": "not covered",
+       "labels": [
+        "COST_TYPE"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "text": "Product type ........ PPO"
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 22,
+       "end": 25,
+       "text": "PPO",
+       "labels": [
+        "PLAN_TYPE"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "text": "This HMO plan for Riverbend Foods has the following cost sharing."
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 5,
+       "end": 8,
+       "text": "HMO",
+       "labels": [
+        "PLAN_TYPE"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "text": "Members pay a $30 copay for each primary care visit and a $60 copay for specialist visits."
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 14,
+       "end": 17,
+       "text": "$30",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 18,
+       "end": 23,
+       "text": "copay",
+       "labels": [
+        "COST_TYPE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 33,
+       "end": 51,
+       "text": "primary care visit",
+       "labels": [
+        "SERVICE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 58,
+       "end": 61,
+       "text": "$60",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 62,
+       "end": 67,
+       "text": "copay",
+       "labels": [
+        "COST_TYPE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 72,
+       "end": 89,
+       "text": "specialist visits",
+       "labels": [
+        "SERVICE"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "text": "After the deductible, members pay 30% coinsurance for covered network services."
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 0,
+       "end": 20,
+       "text": "After the deductible",
+       "labels": [
+        "DEDUCTIBLE_RULE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 34,
+       "end": 37,
+       "text": "30%",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 38,
+       "end": 49,
+       "text": "coinsurance",
+       "labels": [
+        "COST_TYPE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 62,
+       "end": 69,
+       "text": "network",
+       "labels": [
+        "NETWORK"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "text": "Hospital emergency room visit: $300 copay, deductible applies."
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 0,
+       "end": 29,
+       "text": "Hospital emergency room visit",
+       "labels": [
+        "SERVICE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 31,
+       "end": 35,
+       "text": "$300",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 36,
+       "end": 41,
+       "text": "copay",
+       "labels": [
+        "COST_TYPE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 43,
+       "end": 61,
+       "text": "deductible applies",
+       "labels": [
+        "DEDUCTIBLE_RULE"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "text": "Ambulatory surgery center: 10% coinsurance (after deductible). Must be pre-certified; benefits may be reduced without prior authorization."
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 0,
+       "end": 25,
+       "text": "Ambulatory surgery center",
+       "labels": [
+        "SERVICE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 27,
+       "end": 30,
+       "text": "10%",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 31,
+       "end": 42,
+       "text": "coinsurance",
+       "labels": [
+        "COST_TYPE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 44,
+       "end": 60,
+       "text": "after deductible",
+       "labels": [
+        "DEDUCTIBLE_RULE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 63,
+       "end": 84,
+       "text": "Must be pre-certified",
+       "labels": [
+        "PRIOR_AUTH"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "text": "Behavioral health office visit: $20 copay."
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 0,
+       "end": 30,
+       "text": "Behavioral health office visit",
+       "labels": [
+        "SERVICE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 32,
+       "end": 35,
+       "text": "$20",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 36,
+       "end": 41,
+       "text": "copay",
+       "labels": [
+        "COST_TYPE"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "text": "Mental health and substance use outpatient visit: No charge."
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 0,
+       "end": 48,
+       "text": "Mental health and substance use outpatient visit",
+       "labels": [
+        "SERVICE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 50,
+       "end": 59,
+       "text": "No charge",
+       "labels": [
+        "COST_TYPE"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "text": "Spinal manipulation (chiropractic): $50 copay. 12 visit annual maximum."
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 0,
+       "end": 34,
+       "text": "Spinal manipulation (chiropractic)",
+       "labels": [
+        "SERVICE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 36,
+       "end": 39,
+       "text": "$50",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 40,
+       "end": 45,
+       "text": "copay",
+       "labels": [
+        "COST_TYPE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 47,
+       "end": 70,
+       "text": "12 visit annual maximum",
+       "labels": [
+        "LIMIT"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "text": "High-tech imaging: 20% coinsurance after deductible. Prior authorization required."
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 0,
+       "end": 17,
+       "text": "High-tech imaging",
+       "labels": [
+        "SERVICE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 19,
+       "end": 22,
+       "text": "20%",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 23,
+       "end": 34,
+       "text": "coinsurance",
+       "labels": [
+        "COST_TYPE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 35,
+       "end": 51,
+       "text": "after deductible",
+       "labels": [
+        "DEDUCTIBLE_RULE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 53,
+       "end": 81,
+       "text": "Prior authorization required",
+       "labels": [
+        "PRIOR_AUTH"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "text": "Office visit, specialist: $45 copay (deductible waived)."
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 0,
+       "end": 24,
+       "text": "Office visit, specialist",
+       "labels": [
+        "SERVICE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 26,
+       "end": 29,
+       "text": "$45",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 30,
+       "end": 35,
+       "text": "copay",
+       "labels": [
+        "COST_TYPE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 37,
+       "end": 54,
+       "text": "deductible waived",
+       "labels": [
+        "DEDUCTIBLE_RULE"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "text": "- Primary Care Physician office visit: the copay is $15 per visit (replaces $25)."
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 2,
+       "end": 37,
+       "text": "Primary Care Physician office visit",
+       "labels": [
+        "SERVICE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 43,
+       "end": 48,
+       "text": "copay",
+       "labels": [
+        "COST_TYPE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 52,
+       "end": 55,
+       "text": "$15",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 76,
+       "end": 79,
+       "text": "$25",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "text": "- Outpatient physical therapy: the annual visit limit is increased to 40 visits."
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 2,
+       "end": 29,
+       "text": "Outpatient physical therapy",
+       "labels": [
+        "SERVICE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 70,
+       "end": 79,
+       "text": "40 visits",
+       "labels": [
+        "LIMIT"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "text": "- Advanced imaging (MRI, CT, PET): prior authorization is waived for this group."
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 2,
+       "end": 33,
+       "text": "Advanced imaging (MRI, CT, PET)",
+       "labels": [
+        "SERVICE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 35,
+       "end": 64,
+       "text": "prior authorization is waived",
+       "labels": [
+        "PRIOR_AUTH"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "text": "Generic drugs: $5 copay per prescription; deductible does not apply."
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 0,
+       "end": 13,
+       "text": "Generic drugs",
+       "labels": [
+        "SERVICE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 15,
+       "end": 17,
+       "text": "$5",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 18,
+       "end": 23,
+       "text": "copay",
+       "labels": [
+        "COST_TYPE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 42,
+       "end": 67,
+       "text": "deductible does not apply",
+       "labels": [
+        "DEDUCTIBLE_RULE"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "text": "Tier 2 preferred brand drugs: $50 copay after deductible."
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 0,
+       "end": 28,
+       "text": "Tier 2 preferred brand drugs",
+       "labels": [
+        "SERVICE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 30,
+       "end": 33,
+       "text": "$50",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 34,
+       "end": 39,
+       "text": "copay",
+       "labels": [
+        "COST_TYPE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 40,
+       "end": 56,
+       "text": "after deductible",
+       "labels": [
+        "DEDUCTIBLE_RULE"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "text": "Laboratory services: $20 copay."
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 0,
+       "end": 19,
+       "text": "Laboratory services",
+       "labels": [
+        "SERVICE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 21,
+       "end": 24,
+       "text": "$20",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 25,
+       "end": 30,
+       "text": "copay",
+       "labels": [
+        "COST_TYPE"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "text": "Inpatient admission (facility): $500 copay per admission after deductible. Prior authorization required."
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 0,
+       "end": 30,
+       "text": "Inpatient admission (facility)",
+       "labels": [
+        "SERVICE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 32,
+       "end": 36,
+       "text": "$500",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 37,
+       "end": 42,
+       "text": "copay",
+       "labels": [
+        "COST_TYPE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 57,
+       "end": 73,
+       "text": "after deductible",
+       "labels": [
+        "DEDUCTIBLE_RULE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 75,
+       "end": 103,
+       "text": "Prior authorization required",
+       "labels": [
+        "PRIOR_AUTH"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "text": "Calendar year deductible (out-of-network) ........ $3,000 per person / $6,000 per family"
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 0,
+       "end": 24,
+       "text": "Calendar year deductible",
+       "labels": [
+        "ACCUMULATOR"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 26,
+       "end": 40,
+       "text": "out-of-network",
+       "labels": [
+        "NETWORK"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 51,
+       "end": 57,
+       "text": "$3,000",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 58,
+       "end": 68,
+       "text": "per person",
+       "labels": [
+        "COVERAGE_LEVEL"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 71,
+       "end": 77,
+       "text": "$6,000",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 78,
+       "end": 88,
+       "text": "per family",
+       "labels": [
+        "COVERAGE_LEVEL"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "text": "This plan uses an aggregate (non-embedded) family deductible."
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 43,
+       "end": 49,
+       "text": "family",
+       "labels": [
+        "COVERAGE_LEVEL"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 50,
+       "end": 60,
+       "text": "deductible",
+       "labels": [
+        "ACCUMULATOR"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "text": "There is no deductible for network providers."
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 12,
+       "end": 22,
+       "text": "deductible",
+       "labels": [
+        "ACCUMULATOR"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 27,
+       "end": 44,
+       "text": "network providers",
+       "labels": [
+        "NETWORK"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "text": "Out-of-pocket maximum (out-of-network) ........ $12,000 / $24,000"
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 0,
+       "end": 21,
+       "text": "Out-of-pocket maximum",
+       "labels": [
+        "ACCUMULATOR"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 23,
+       "end": 37,
+       "text": "out-of-network",
+       "labels": [
+        "NETWORK"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 48,
+       "end": 55,
+       "text": "$12,000",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 58,
+       "end": 65,
+       "text": "$24,000",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "text": "If you have a hospital stay | Facility fee (e.g., hospital room) | 20% coinsurance after deductible | 50% coinsurance | Preauthorization is required."
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 30,
+       "end": 64,
+       "text": "Facility fee (e.g., hospital room)",
+       "labels": [
+        "SERVICE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 67,
+       "end": 70,
+       "text": "20%",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 71,
+       "end": 82,
+       "text": "coinsurance",
+       "labels": [
+        "COST_TYPE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 83,
+       "end": 99,
+       "text": "after deductible",
+       "labels": [
+        "DEDUCTIBLE_RULE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 102,
+       "end": 105,
+       "text": "50%",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 106,
+       "end": 117,
+       "text": "coinsurance",
+       "labels": [
+        "COST_TYPE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 120,
+       "end": 148,
+       "text": "Preauthorization is required",
+       "labels": [
+        "PRIOR_AUTH"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "text": "Rehabilitation services (physical therapy) | $45 copay per visit | 40% coinsurance | Coverage is limited to 25 visits per calendar year."
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 0,
+       "end": 42,
+       "text": "Rehabilitation services (physical therapy)",
+       "labels": [
+        "SERVICE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 45,
+       "end": 48,
+       "text": "$45",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 49,
+       "end": 54,
+       "text": "copay",
+       "labels": [
+        "COST_TYPE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 67,
+       "end": 70,
+       "text": "40%",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 71,
+       "end": 82,
+       "text": "coinsurance",
+       "labels": [
+        "COST_TYPE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 108,
+       "end": 135,
+       "text": "25 visits per calendar year",
+       "labels": [
+        "LIMIT"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "text": "Emergency room care | $400 copay after deductible | 40% coinsurance | None"
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 0,
+       "end": 19,
+       "text": "Emergency room care",
+       "labels": [
+        "SERVICE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 22,
+       "end": 26,
+       "text": "$400",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 27,
+       "end": 32,
+       "text": "copay",
+       "labels": [
+        "COST_TYPE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 33,
+       "end": 49,
+       "text": "after deductible",
+       "labels": [
+        "DEDUCTIBLE_RULE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 52,
+       "end": 55,
+       "text": "40%",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 56,
+       "end": 67,
+       "text": "coinsurance",
+       "labels": [
+        "COST_TYPE"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "text": "Urgent care | $100 copay; deductible does not apply | 40% coinsurance | None"
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 0,
+       "end": 11,
+       "text": "Urgent care",
+       "labels": [
+        "SERVICE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 14,
+       "end": 18,
+       "text": "$100",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 19,
+       "end": 24,
+       "text": "copay",
+       "labels": [
+        "COST_TYPE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 26,
+       "end": 51,
+       "text": "deductible does not apply",
+       "labels": [
+        "DEDUCTIBLE_RULE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 54,
+       "end": 57,
+       "text": "40%",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 58,
+       "end": 69,
+       "text": "coinsurance",
+       "labels": [
+        "COST_TYPE"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "text": "Product type ........ HDHP"
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 22,
+       "end": 26,
+       "text": "HDHP",
+       "labels": [
+        "PLAN_TYPE"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "text": "Plan coinsurance ........ Member pays 10% in-network; no out-of-network benefits"
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 5,
+       "end": 16,
+       "text": "coinsurance",
+       "labels": [
+        "COST_TYPE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 38,
+       "end": 41,
+       "text": "10%",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 42,
+       "end": 52,
+       "text": "in-network",
+       "labels": [
+        "NETWORK"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 57,
+       "end": 71,
+       "text": "out-of-network",
+       "labels": [
+        "NETWORK"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "text": "Pharmacy. Generic drugs: $15 copay per fill. Preferred brand drugs: $35 copay per fill."
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 10,
+       "end": 23,
+       "text": "Generic drugs",
+       "labels": [
+        "SERVICE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 25,
+       "end": 28,
+       "text": "$15",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 29,
+       "end": 34,
+       "text": "copay",
+       "labels": [
+        "COST_TYPE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 45,
+       "end": 66,
+       "text": "Preferred brand drugs",
+       "labels": [
+        "SERVICE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 68,
+       "end": 71,
+       "text": "$35",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 72,
+       "end": 77,
+       "text": "copay",
+       "labels": [
+        "COST_TYPE"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "text": "Doctor visits. Office visit, primary care provider: $25 copay. Office visit, specialist: $50 copay."
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 15,
+       "end": 50,
+       "text": "Office visit, primary care provider",
+       "labels": [
+        "SERVICE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 52,
+       "end": 55,
+       "text": "$25",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 56,
+       "end": 61,
+       "text": "copay",
+       "labels": [
+        "COST_TYPE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 63,
+       "end": 87,
+       "text": "Office visit, specialist",
+       "labels": [
+        "SERVICE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 89,
+       "end": 92,
+       "text": "$50",
+       "labels": [
+        "AMOUNT"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 93,
+       "end": 98,
+       "text": "copay",
+       "labels": [
+        "COST_TYPE"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "text": "This EPO plan for Oak Hollow County has the following cost sharing."
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 5,
+       "end": 8,
+       "text": "EPO",
+       "labels": [
+        "PLAN_TYPE"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "text": "Notwithstanding anything to the contrary in the Schedule of Benefits above, the following provisions apply to members of this group:"
+  },
+  "annotations": [
+   {
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "text": "Coverage period: 01/01/2027 - 12/31/2027"
+  },
+  "annotations": [
+   {
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "text": "Important Questions | Answers | Why This Matters"
+  },
+  "annotations": [
+   {
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "text": "Call customer service at 1-800-555-0100 for help finding a provider."
+  },
+  "annotations": [
+   {
+    "result": []
+   }
+  ]
+ }
+]

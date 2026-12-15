@@ -1,0 +1,30 @@
+Example Health Plan
+SCHEDULE OF BENEFITS
+Group: Granite Peak Engineering
+Plan: Silver HDHP 2000 (HDHP)
+Coverage period: 01/01/2026 - 12/31/2026
+
+PLAN PROVISIONS
+Product type ........ HDHP
+Calendar year deductible (in-network) ........ $2,000 per person / $4,000 per family (non-embedded)
+Calendar year deductible (out-of-network) ........ $4,000 per person / $8,000 per family
+Out-of-pocket maximum (in-network) ........ $5,000 / $10,000
+Out-of-pocket maximum (out-of-network) ........ $10,000 / $20,000
+Plan coinsurance ........ Member pays 20% in-network, 50% out-of-network
+
+COVERED SERVICES (in-network member cost share)
+Primary Care Physician office visit ........ 20% coinsurance, deductible applies
+Specialist office visit ........ 20% coinsurance, deductible applies
+Urgent care center visit ........ 20% coinsurance after deductible
+Emergency room services ........ 20% coinsurance (after deductible)
+Inpatient hospital services ........ 20% coinsurance after deductible [Prior authorization required.]
+Outpatient surgical services ........ 20% coinsurance after deductible [Preauthorization is required.]
+Advanced imaging (MRI, CT, PET) ........ 20% coinsurance after deductible [Preauthorization is required.]
+Laboratory services ........ 20% coinsurance (after deductible)
+Behavioral health office visit ........ 20% coinsurance, deductible applies
+Outpatient physical therapy ........ 20% coinsurance (after deductible) [30 visit annual maximum.]
+Spinal manipulation (chiropractic) ........ 20% coinsurance after deductible [Coverage is limited to 24 visits per calendar year.]
+Tier 1 generic prescription drugs ........ 20% coinsurance after deductible
+Tier 2 preferred brand drugs ........ $50 copay/fill (after deductible)
+
+Out-of-network services: member pays 50% coinsurance after the out-of-network deductible.

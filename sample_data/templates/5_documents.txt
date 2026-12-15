@@ -1,0 +1,19 @@
+EXAMPLE DIABETES CLINIC - INPATIENT HYPERGLYCAEMIA PROTOCOL (illustrative sample document)
+
+1. Scope
+This protocol applies to adult inpatients with known or newly found diabetes on general wards. It does not apply to diabetic ketoacidosis or hyperosmolar hyperglycaemic state, which follow the separate emergency protocol, or to pregnancy.
+
+2. Monitoring
+Check capillary blood glucose before meals and at bedtime for patients who are eating. For patients who are nil by mouth or on continuous enteral feeding, check every 4-6 hours. The target range for most inpatients is 140-180 mg/dL (7.8-10.0 mmol/L).
+
+3. Basal-bolus insulin
+For patients who are eating, use basal insulin with prandial insulin and a correction scale. Sliding-scale insulin on its own is not recommended. Start with a total daily dose of about 0.3-0.5 units per kg, using the lower dose for older patients and those with reduced kidney function. Give half as basal insulin and divide the remaining half between meals.
+
+4. Hypoglycaemia
+Any glucose below 70 mg/dL is treated immediately using the hypoglycaemia protocol and recorded as an incident. After any episode, the insulin regimen must be reviewed the same day, and the basal dose is usually reduced by 10-20%.
+
+5. Escalation
+Contact the diabetes team if glucose is above 300 mg/dL on two consecutive readings, if blood or urine ketones are present, or if there are two or more hypoglycaemic episodes in 24 hours.
+
+6. Discharge
+Before discharge, confirm the patient can check glucose and give insulin, has written sick-day rules, has supplies, and has a follow-up appointment within 2 weeks if insulin was started or changed.

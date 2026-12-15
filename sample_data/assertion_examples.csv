@@ -1,0 +1,85 @@
+sentence,entity,label
+Seizures was ruled out.,seizures,absent
+No stroke.,stroke,absent
+Father is a known case of diabetes.,diabetes,family
+No evidence of tuberculosis on examination.,tuberculosis,absent
+Mother had tuberculosis.,tuberculosis,family
+Without jaundice.,jaundice,absent
+Status post stroke.,stroke,historical
+Probable breathlessness on imaging.,breathlessness,possible
+Watch for headache.,headache,hypothetical
+Patient denies jaundice.,jaundice,absent
+Findings consistent with chest pain.,chest pain,present
+No hypertension.,hypertension,absent
+Brother diagnosed with fever.,fever,family
+Monitor for pneumonia.,pneumonia,hypothetical
+Status post anaemia.,anaemia,historical
+Complains of vomiting.,vomiting,present
+Patient denies vomiting.,vomiting,absent
+Status post breathlessness.,breathlessness,historical
+Brother diagnosed with tuberculosis.,tuberculosis,family
+Likely breathlessness.,breathlessness,possible
+Patient has seizures.,seizures,present
+Likely stroke.,stroke,possible
+History of breathlessness in 2019.,breathlessness,historical
+No diabetes.,diabetes,absent
+Status post chest pain.,chest pain,historical
+"Suspected hypertension, awaiting reports.",hypertension,possible
+"Past history of chest pain, treated.",chest pain,historical
+Brother diagnosed with diabetes.,diabetes,family
+Patient has chest pain.,chest pain,present
+Brother diagnosed with pneumonia.,pneumonia,family
+No seizures.,seizures,absent
+Watch for chest pain.,chest pain,hypothetical
+Possible vomiting.,vomiting,possible
+"Suspected seizures, awaiting reports.",seizures,possible
+Cannot exclude anaemia.,anaemia,possible
+"Past history of anaemia, treated.",anaemia,historical
+Possible seizures.,seizures,possible
+Father is a known case of bleeding.,bleeding,family
+Status post jaundice.,jaundice,historical
+Fever was ruled out.,fever,absent
+Watch for fever.,fever,hypothetical
+Monitor for chest pain.,chest pain,hypothetical
+Brother diagnosed with seizures.,seizures,family
+"Past history of hypertension, treated.",hypertension,historical
+Mother had jaundice.,jaundice,family
+History of seizures in 2019.,seizures,historical
+Presented with fever for 3 days.,fever,present
+Admitted for management of stroke.,stroke,present
+Probable fever on imaging.,fever,possible
+Tuberculosis was ruled out.,tuberculosis,absent
+Mother had pneumonia.,pneumonia,family
+Probable breathlessness on imaging.,breathlessness,possible
+Patient has stroke.,stroke,present
+Likely asthma.,asthma,possible
+Diagnosed with asthma this admission.,asthma,present
+Monitor for asthma.,asthma,hypothetical
+Findings consistent with headache.,headache,present
+"Suspected pneumonia, awaiting reports.",pneumonia,possible
+Diabetes was ruled out.,diabetes,absent
+Watch for hypertension.,hypertension,hypothetical
+Patient has hypertension.,hypertension,present
+Possible asthma.,asthma,possible
+Advised to come back in case of tuberculosis.,tuberculosis,hypothetical
+Complains of fever.,fever,present
+Without headache.,headache,absent
+Patient has hypertension.,hypertension,present
+Advised to come back in case of vomiting.,vomiting,hypothetical
+K/c/o asthma.,asthma,historical
+Diagnosed with fever this admission.,fever,present
+Advised to come back in case of headache.,headache,hypothetical
+Brother diagnosed with seizures.,seizures,family
+Watch for jaundice.,jaundice,hypothetical
+Father is a known case of asthma.,asthma,family
+Watch for anaemia.,anaemia,hypothetical
+Status post tuberculosis.,tuberculosis,historical
+Findings consistent with anaemia.,anaemia,present
+K/c/o diabetes.,diabetes,historical
+Seizures was ruled out.,seizures,absent
+Probable tuberculosis on imaging.,tuberculosis,possible
+Monitor for headache.,headache,hypothetical
+Watch for diabetes.,diabetes,hypothetical
+Mother had stroke.,stroke,family
+K/c/o fever.,fever,historical
+Mother had fever.,fever,family

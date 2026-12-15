@@ -1,0 +1,23 @@
+Example Health Plan
+Benefit Summary
+Group: Summit Valley Clinic Staff
+Plan: Bronze HMO 1500 (HMO)
+Coverage period: 01/01/2025 - 12/31/2025
+
+
+This HMO plan for Summit Valley Clinic Staff has the following cost sharing. Deductible: $1,500 individual / $3,000 family for network providers; out-of-network care is not covered. Each family member only needs to meet their own individual deductible before the plan pays (embedded deductible). Out-of-pocket maximum: $8,000 individual / $16,000 family for network providers. After the deductible, members pay 0% coinsurance for covered network services; services from out-of-network providers are not covered except emergencies.
+
+Doctor visits. Office visit, primary care provider: $30 copay. Office visit, specialist: $75 copay/visit; deductible does not apply. Mental health and substance use outpatient visit: $30 copay/visit. Urgent care facility: $75 copay per visit (deductible waived).
+
+Hospital and emergency care. Hospital emergency room visit: $200 copay/visit; deductible does not apply. Inpatient admission (facility): 0% coinsurance, deductible applies. Preauthorization is required. Ambulatory surgery center: $350 copay after deductible. Must be pre-certified; benefits may be reduced without prior authorization.
+
+Therapy. Physical therapy: $60 copay; deductible does not apply. Coverage is limited to 60 visits per calendar year. Chiropractic services: $50 copay, deductible does not apply. Limited to 15 visits per year.
+
+Pharmacy. Generic drugs: $5 copay (deductible waived). Preferred brand drugs: $30 copay/fill (deductible waived).
+
+Tests. Lab and blood work: $0 copay, deductible does not apply. High-tech imaging: No charge. Prior authorization required.
+
+
+EMPLOYER RIDER - SUMMIT VALLEY CLINIC STAFF
+Notwithstanding anything to the contrary in the Schedule of Benefits above, the following provisions apply to members of this group:
+- Specialist office visit: the copay is $55 per visit (replaces $75).

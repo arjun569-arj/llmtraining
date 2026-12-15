@@ -1,0 +1,29 @@
+Example Health Plan
+Summary of Benefits and Coverage: What this Plan Covers & What You Pay for Covered Services
+Group: Prairie Wind Energy
+Plan: Silver HMO 250 (HMO)
+Coverage period: 01/01/2025 - 12/31/2025
+
+Important Questions | Answers | Why This Matters
+What is the overall deductible? | $250 individual / $500 family for network providers; out-of-network care is not covered. Each family member only needs to meet their own individual deductible before the plan pays (embedded deductible). | Generally, you must pay all of the costs from providers up to the deductible amount before this plan begins to pay.
+What is the out-of-pocket limit for this plan? | $6,500 individual / $13,000 family for network providers. | The out-of-pocket limit is the most you could pay in a year for covered services.
+What is your coinsurance after the deductible? | 10% for network providers; out-of-network care is not covered. | 
+
+Common Medical Event | Services You May Need | Network Provider (You will pay the least) | Out-of-Network Provider (You will pay the most) | Limitations, Exceptions, & Other Important Information
+If you visit a health care provider's office or clinic | Primary care visit to treat an injury or illness | $15 copay per visit; deductible does not apply | Not covered | None
+ | Specialist visit | $30 copay/visit, deductible does not apply | Not covered | —
+If you need immediate medical attention | Urgent care | $75 copay per visit; deductible does not apply | Not covered | —
+ | Emergency room care | $150 copay per visit (deductible waived) | Not covered | None
+If you have a hospital stay | Facility fee (e.g., hospital room) | 10% coinsurance, deductible applies | Not covered | Prior authorization required.
+If you have outpatient surgery | Outpatient surgery facility fee | 10% coinsurance (after deductible) | Not covered | Preauthorization is required.
+If you have a test | Imaging (CT/PET scans, MRIs) | $200 copay/visit, deductible does not apply | Not covered | Must be pre-certified; benefits may be reduced without prior authorization.
+ | Diagnostic test (x-ray, blood work) | $10 copay/visit, deductible does not apply | Not covered | —
+If you need mental health or substance abuse services | Outpatient mental health services | $15 copay per visit, deductible does not apply | Not covered | None
+If you need help recovering or have other special health needs | Rehabilitation services (physical therapy) | $50 copay/visit | Not covered | Coverage is limited to 20 visits per calendar year.
+ | Chiropractic care | $40 copay per visit, deductible does not apply | Not covered | Limited to 20 visits per year.
+If you need drugs to treat your illness or condition | Generic drugs (Tier 1) | $10 copay/fill; deductible does not apply | Not covered | —
+ | Preferred brand drugs (Tier 2) | $40 copay per prescription, deductible does not apply | Not covered | None
+
+EMPLOYER RIDER - PRAIRIE WIND ENERGY
+Notwithstanding anything to the contrary in the Schedule of Benefits above, the following provisions apply to members of this group:
+- Primary Care Physician office visit: the copay is $10 per visit (replaces $15).

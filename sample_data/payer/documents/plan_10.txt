@@ -1,0 +1,32 @@
+Example Health Plan
+SCHEDULE OF BENEFITS
+Group: Oak Hollow County
+Plan: Platinum HMO No Deductible (HMO)
+Coverage period: 01/01/2027 - 12/31/2027
+
+PLAN PROVISIONS
+Product type ........ HMO
+Calendar year deductible (in-network) ........ None
+Out-of-pocket maximum (in-network) ........ $7,500 / $15,000
+Plan coinsurance ........ Member pays 30% in-network; no out-of-network benefits
+
+COVERED SERVICES (in-network member cost share)
+Primary Care Physician office visit ........ $40 copay/visit
+Specialist office visit ........ $80 copay per visit
+Urgent care center visit ........ $60 copay/visit
+Emergency room services ........ $300 copay (after deductible)
+Inpatient hospital services ........ 30% coinsurance [Preauthorization is required.]
+Outpatient surgical services ........ $350 copay [Preauthorization is required.]
+Advanced imaging (MRI, CT, PET) ........ 30% coinsurance after deductible [Prior authorization required.]
+Laboratory services ........ $0 copay
+Behavioral health office visit ........ $40 copay/visit
+Outpatient physical therapy ........ $50 copay/visit [Coverage is limited to 60 visits per calendar year.]
+Spinal manipulation (chiropractic) ........ $40 copay [Limited to 24 visits per year.]
+Tier 1 generic prescription drugs ........ $20 copay per prescription
+Tier 2 preferred brand drugs ........ $40 copay/fill
+
+Out-of-network services: not covered except emergencies.
+
+EMPLOYER RIDER - OAK HOLLOW COUNTY
+Notwithstanding anything to the contrary in the Schedule of Benefits above, the following provisions apply to members of this group:
+- Outpatient physical therapy: the annual visit limit is increased to 70 visits.

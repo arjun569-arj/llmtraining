@@ -1,0 +1,25 @@
+# MedTune Studio on one GPU server.
+#   1. Copy .env.example to .env and set MEDTUNE_ADMIN_USER / MEDTUNE_ADMIN_PASSWORD for the first start.
+#   2. docker compose up -d --build
+#   3. Put HTTPS in front (see DEPLOYMENT.md); the app listens only on 127.0.0.1:7860 on the host.
+services:
+  medtune:
+    build: .
+    image: medtune-studio:latest
+    restart: unless-stopped
+    env_file: .env
+    ports:
+      - "127.0.0.1:7860:7860"        # reachable only through the reverse proxy on this host
+    volumes:
+      - medtune-data:/data           # workspace (documents, datasets, runs, audit log) and model cache
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    shm_size: "8gb"
+
+volumes:
+  medtune-data:

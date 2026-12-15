@@ -1,0 +1,164 @@
+#!/usr/bin/env bash
+# medtunectl - manage MedTune Studio on a server installed with deploy/hostinger/install.sh
+#
+#   medtunectl status            is it running, which GPU, where to open it
+#   medtunectl start|stop|restart
+#   medtunectl logs              follow the app log (Ctrl+C to leave)
+#   medtunectl users list|add NAME --role admin|trainer|reviewer|viewer|passwd NAME|remove NAME
+#   medtunectl backup            pack users, documents, datasets, runs and the audit log (not the model cache)
+#   medtunectl restore FILE.tgz  put a backup back (stops and starts the app)
+#   medtunectl update FILE.zip   install a new version of the code; data and settings are kept
+#   medtunectl gpu               nvidia-smi
+#   medtunectl enable            start automatically at boot (systemd only)
+set -euo pipefail
+PREFIX=/opt/medtune
+ENV_FILE=/etc/medtune/medtune.env
+PY="$PREFIX/venv/bin/python"
+LOG="$PREFIX/logs/app.log"
+PIDF="$PREFIX/logs/app.pid"
+UNIT=/etc/systemd/system/medtune.service
+
+need_root() { [ "$(id -u)" = 0 ] || { echo "Run with sudo."; exit 1; }; }
+has_systemd() { [ -d /run/systemd/system ] && command -v systemctl >/dev/null; }
+CLEAN_ENV=(env -i PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin HOME=/opt/medtune LANG=C.UTF-8 "TERM=${TERM:-dumb}")
+as_app() {  # run a command as the medtune user with only the settings file's environment (like the service)
+  runuser -u medtune -- "${CLEAN_ENV[@]}" bash -c 'set -a; . "$0"; set +a; cd /opt/medtune/app; exec "$@"' "$ENV_FILE" "$@"
+}
+port() { grep -oP '^MEDTUNE_PORT=\K\d+' "$ENV_FILE" 2>/dev/null || echo 7860; }
+scheme() { grep -q '^MEDTUNE_SSL_CERT=' "$ENV_FILE" && echo https || echo http; }
+
+write_unit() {
+  cat > "$UNIT" <<UNIT
+[Unit]
+Description=MedTune Studio
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=medtune
+Group=medtune
+WorkingDirectory=$PREFIX/app
+EnvironmentFile=$ENV_FILE
+ExecStart=$PY app.py
+Restart=on-failure
+RestartSec=5
+# keep training runs alive when only the web app restarts; 'medtunectl stop' stops them too
+KillMode=process
+TimeoutStopSec=30
+LimitNOFILE=65536
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=full
+ProtectHome=yes
+ReadWritePaths=$PREFIX
+StandardOutput=append:$LOG
+StandardError=append:$LOG
+
+[Install]
+WantedBy=multi-user.target
+UNIT
+  systemctl daemon-reload
+}
+
+stop_training() {  # training and evaluation run as child processes of the app
+  pkill -u medtune -f "medtune.train|medtune.nlp_train|medtune.evaluate" 2>/dev/null || true
+}
+
+start() {
+  need_root
+  touch "$LOG"; chown medtune:medtune "$LOG"
+  if as_app "$PY" -m medtune.users list 2>/dev/null | grep -q '^No users'; then
+    echo "No users yet, and the app will not run on a public address without login."
+    echo "Create the first admin, then start:  sudo medtunectl users add NAME --role admin && sudo medtunectl start"
+    exit 1
+  fi
+  if has_systemd; then
+    [ -f "$UNIT" ] || write_unit
+    systemctl start medtune
+  else
+    if [ -f "$PIDF" ] && kill -0 "$(cat "$PIDF")" 2>/dev/null; then echo "Already running."; return; fi
+    # no systemd (container-style instance): keep it running with a small restart loop
+    setsid bash -c 'while :; do "$@"; echo "[medtunectl] app exited, restarting in 5 s"; sleep 5; done' _ \
+      runuser -u medtune -- "${CLEAN_ENV[@]}" bash -c 'set -a; . "$0"; set +a; cd /opt/medtune/app; exec "$1" app.py' "$ENV_FILE" "$PY" \
+      >> "$LOG" 2>&1 < /dev/null &
+    echo $! > "$PIDF"
+    echo "Started without systemd. After a reboot run: sudo medtunectl start"
+  fi
+}
+
+stop() {
+  need_root
+  if has_systemd && [ -f "$UNIT" ]; then systemctl stop medtune || true; fi
+  if [ -f "$PIDF" ]; then kill -- -"$(cat "$PIDF")" 2>/dev/null || kill "$(cat "$PIDF")" 2>/dev/null || true; rm -f "$PIDF"; fi
+  stop_training
+}
+
+status() {
+  local up=0
+  if has_systemd && [ -f "$UNIT" ]; then systemctl is-active --quiet medtune && up=1
+  elif [ -f "$PIDF" ] && kill -0 "$(cat "$PIDF")" 2>/dev/null; then up=1; fi
+  local code
+  code=$(curl -ks -o /dev/null -w '%{http_code}' --max-time 5 "$(scheme)://127.0.0.1:$(port)/" || true)
+  echo "Service:   $([ $up = 1 ] && echo running || echo stopped)"
+  echo "Web app:   $([ "$code" = 200 ] && echo "answering on $(scheme)://<server>:$(port)" || echo "not answering yet (HTTP $code); see: medtunectl logs")"
+  echo "GPU:       $(nvidia-smi --query-gpu=name,memory.used,memory.total,utilization.gpu --format=csv,noheader 2>/dev/null | head -1)"
+  echo "Training:  $(pgrep -u medtune -fc 'medtune.train|medtune.nlp_train' || true) run(s) active"
+  echo "Disk:      $(df -h --output=avail "$PREFIX" | tail -1 | tr -d ' ') free under $PREFIX"
+  [ "$code" = 200 ]
+}
+
+backup() {
+  need_root
+  local f="$PREFIX/backups/medtune-data-$(date +%Y%m%d-%H%M).tgz"
+  tar -C "$PREFIX" --exclude=data/hf-cache --exclude='data/runs/*/checkpoint-*' -czf "$f" data
+  chown medtune:medtune "$f"; chmod 600 "$f"
+  local ip; ip=$(curl -fsS --max-time 5 https://api.ipify.org 2>/dev/null || hostname -I | awk '{print $1}')
+  local sshp; sshp=$(echo "${SSH_CONNECTION:-}" | awk '{print $4}'); sshp=${sshp:-22}
+  echo "Backup: $f ($(du -h "$f" | cut -f1)). Base models are not included; they download again."
+  echo "Copy it off the server, from your computer:"
+  echo "  scp -P $sshp root@$ip:$f ."
+  ls -1t "$PREFIX"/backups/*.tgz 2>/dev/null | tail -n +6 | xargs -r rm -f   # keep the last 5
+}
+
+restore() {
+  need_root
+  [ -f "${1:-}" ] || { echo "Usage: medtunectl restore FILE.tgz"; exit 1; }
+  stop
+  local old="$PREFIX/data.before-restore-$(date +%s)"
+  mv "$PREFIX/data" "$old"
+  tar -C "$PREFIX" -xzf "$1"
+  [ -d "$old/hf-cache" ] && mv "$old/hf-cache" "$PREFIX/data/hf-cache"      # keep the downloaded models
+  mkdir -p "$PREFIX/data/hf-cache"
+  chown -R medtune:medtune "$PREFIX/data"
+  start
+  echo "Restored. The previous data is in $old; delete it once you have checked."
+}
+
+update() {
+  need_root
+  [ -f "${1:-}" ] || { echo "Usage: medtunectl update medtune_studio.zip"; exit 1; }
+  local tmp; tmp=$(mktemp -d)
+  python3 -m zipfile -e "$1" "$tmp"
+  local src; src=$(dirname "$(find "$tmp" -maxdepth 3 -name app.py | head -1)")
+  [ -f "$src/app.py" ] || { echo "No app.py in $1"; exit 1; }
+  # shellcheck disable=SC2046
+  bash "$src/deploy/hostinger/install.sh" $(cat /etc/medtune/install.flags 2>/dev/null || echo "--port $(port)")
+  rm -rf "$tmp"
+}
+
+cmd="${1:-status}"; shift || true
+case "$cmd" in
+  start) start ;;
+  stop) stop; echo "Stopped (including any training runs)." ;;
+  restart) need_root; if has_systemd && [ -f "$UNIT" ]; then systemctl restart medtune; else stop; start; fi ;;
+  status) status ;;
+  logs) tail -n 100 -f "$LOG" ;;
+  users) need_root; as_app "$PY" -m medtune.users "$@" ;;
+  backup) backup ;;
+  restore) restore "$@" ;;
+  update) update "$@" ;;
+  gpu) nvidia-smi ;;
+  enable) need_root; if has_systemd; then write_unit; systemctl enable medtune >/dev/null; echo "Starts at boot."; else echo "No systemd here: run 'sudo medtunectl start' after a reboot."; fi ;;
+  -h|--help|help) sed -n '2,13p' "$0" ;;
+  *) echo "Unknown command: $cmd (try: medtunectl help)"; exit 2 ;;
+esac

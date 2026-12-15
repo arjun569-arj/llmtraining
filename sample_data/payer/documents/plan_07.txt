@@ -1,0 +1,30 @@
+Example Health Plan
+SCHEDULE OF BENEFITS
+Group: Harbor Point Logistics
+Plan: Silver HDHP 3300 (HDHP)
+Coverage period: 01/01/2025 - 12/31/2025
+
+PLAN PROVISIONS
+Product type ........ HDHP
+Calendar year deductible (in-network) ........ $3,300 per person / $6,600 per family (embedded)
+Calendar year deductible (out-of-network) ........ $6,600 per person / $13,200 per family
+Out-of-pocket maximum (in-network) ........ $4,000 / $8,000
+Out-of-pocket maximum (out-of-network) ........ $8,000 / $16,000
+Plan coinsurance ........ Member pays 30% in-network, 50% out-of-network
+
+COVERED SERVICES (in-network member cost share)
+Primary Care Physician office visit ........ 30% coinsurance (after deductible)
+Specialist office visit ........ 30% coinsurance after deductible
+Urgent care center visit ........ 30% coinsurance, deductible applies
+Emergency room services ........ 30% coinsurance, deductible applies
+Inpatient hospital services ........ 30% coinsurance (after deductible) [Preauthorization is required.]
+Outpatient surgical services ........ 30% coinsurance, deductible applies [Prior authorization required.]
+Advanced imaging (MRI, CT, PET) ........ 30% coinsurance, deductible applies [Preauthorization is required.]
+Laboratory services ........ 30% coinsurance, deductible applies
+Behavioral health office visit ........ 30% coinsurance, deductible applies
+Outpatient physical therapy ........ 30% coinsurance, deductible applies [30 visit annual maximum.]
+Spinal manipulation (chiropractic) ........ 30% coinsurance (after deductible) [12 visit annual maximum.]
+Tier 1 generic prescription drugs ........ $5 copay after deductible
+Tier 2 preferred brand drugs ........ $35 copay per prescription after deductible
+
+Out-of-network services: member pays 50% coinsurance after the out-of-network deductible.

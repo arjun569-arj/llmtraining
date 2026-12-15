@@ -1,0 +1,30 @@
+Example Health Plan
+SCHEDULE OF BENEFITS
+Group: Summit Valley Clinic Staff
+Plan: Gold HDHP 2000 (HDHP)
+Coverage period: 01/01/2026 - 12/31/2026
+
+PLAN PROVISIONS
+Product type ........ HDHP
+Calendar year deductible (in-network) ........ $2,000 per person / $4,000 per family (embedded)
+Calendar year deductible (out-of-network) ........ $4,000 per person / $8,000 per family
+Out-of-pocket maximum (in-network) ........ $3,000 / $6,000
+Out-of-pocket maximum (out-of-network) ........ $6,000 / $12,000
+Plan coinsurance ........ Member pays 10% in-network, 40% out-of-network
+
+COVERED SERVICES (in-network member cost share)
+Primary Care Physician office visit ........ 10% coinsurance, deductible applies
+Specialist office visit ........ 10% coinsurance, deductible applies
+Urgent care center visit ........ 10% coinsurance after deductible
+Emergency room services ........ 10% coinsurance after deductible
+Inpatient hospital services ........ 10% coinsurance after deductible [Must be pre-certified; benefits may be reduced without prior authorization.]
+Outpatient surgical services ........ 10% coinsurance (after deductible) [Must be pre-certified; benefits may be reduced without prior authorization.]
+Advanced imaging (MRI, CT, PET) ........ 10% coinsurance (after deductible) [Must be pre-certified; benefits may be reduced without prior authorization.]
+Laboratory services ........ 10% coinsurance, deductible applies
+Behavioral health office visit ........ 10% coinsurance after deductible
+Outpatient physical therapy ........ 10% coinsurance after deductible [Coverage is limited to 60 visits per calendar year.]
+Spinal manipulation (chiropractic) ........ 10% coinsurance, deductible applies [Coverage is limited to 20 visits per calendar year.]
+Tier 1 generic prescription drugs ........ 10% coinsurance, deductible applies
+Tier 2 preferred brand drugs ........ 10% coinsurance, deductible applies
+
+Out-of-network services: member pays 40% coinsurance after the out-of-network deductible.

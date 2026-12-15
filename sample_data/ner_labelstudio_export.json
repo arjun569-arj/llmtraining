@@ -1,0 +1,1593 @@
+[
+ {
+  "id": 1,
+  "data": {
+   "text": "Patient: Sunita Rao, UHID 5520-1187. Admitted 12/10/2026 with fever and cough for 5 days. Chest X-ray showed right lower lobe consolidation. Diagnosed with community acquired pneumonia. Started on amoxicillin-clavulanate 625 mg TID and azithromycin 500 mg OD. No history of asthma."
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "value": {
+       "start": 9,
+       "end": 19,
+       "text": "Sunita Rao",
+       "labels": [
+        "NAME"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 26,
+       "end": 35,
+       "text": "5520-1187",
+       "labels": [
+        "ID"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 46,
+       "end": 56,
+       "text": "12/10/2026",
+       "labels": [
+        "DATE"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 62,
+       "end": 67,
+       "text": "fever",
+       "labels": [
+        "PROBLEM"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 72,
+       "end": 77,
+       "text": "cough",
+       "labels": [
+        "PROBLEM"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 90,
+       "end": 101,
+       "text": "Chest X-ray",
+       "labels": [
+        "TEST"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 109,
+       "end": 139,
+       "text": "right lower lobe consolidation",
+       "labels": [
+        "PROBLEM"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 156,
+       "end": 184,
+       "text": "community acquired pneumonia",
+       "labels": [
+        "PROBLEM"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 197,
+       "end": 220,
+       "text": "amoxicillin-clavulanate",
+       "labels": [
+        "DRUG"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 221,
+       "end": 227,
+       "text": "625 mg",
+       "labels": [
+        "DOSE"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 228,
+       "end": 231,
+       "text": "TID",
+       "labels": [
+        "FREQUENCY"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 236,
+       "end": 248,
+       "text": "azithromycin",
+       "labels": [
+        "DRUG"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 249,
+       "end": 255,
+       "text": "500 mg",
+       "labels": [
+        "DOSE"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 256,
+       "end": 258,
+       "text": "OD",
+       "labels": [
+        "FREQUENCY"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 274,
+       "end": 280,
+       "text": "asthma",
+       "labels": [
+        "PROBLEM"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "data": {
+   "text": "Mr. Arjun Mehta, 64 years, k/c/o hypertension and coronary artery disease. Presented with chest pain radiating to left arm. ECG showed ST elevation in leads II, III, aVF. Troponin I was raised. Taken for primary PCI. Discharged on aspirin 75 mg OD, clopidogrel 75 mg OD, atorvastatin 80 mg HS and metoprolol 25 mg BD."
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "value": {
+       "start": 4,
+       "end": 15,
+       "text": "Arjun Mehta",
+       "labels": [
+        "NAME"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 33,
+       "end": 45,
+       "text": "hypertension",
+       "labels": [
+        "PROBLEM"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 50,
+       "end": 73,
+       "text": "coronary artery disease",
+       "labels": [
+        "PROBLEM"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 90,
+       "end": 100,
+       "text": "chest pain",
+       "labels": [
+        "PROBLEM"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 124,
+       "end": 127,
+       "text": "ECG",
+       "labels": [
+        "TEST"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 135,
+       "end": 147,
+       "text": "ST elevation",
+       "labels": [
+        "PROBLEM"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 171,
+       "end": 181,
+       "text": "Troponin I",
+       "labels": [
+        "TEST"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 204,
+       "end": 215,
+       "text": "primary PCI",
+       "labels": [
+        "PROCEDURE"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 231,
+       "end": 238,
+       "text": "aspirin",
+       "labels": [
+        "DRUG"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 239,
+       "end": 244,
+       "text": "75 mg",
+       "labels": [
+        "DOSE"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 245,
+       "end": 247,
+       "text": "OD",
+       "labels": [
+        "FREQUENCY"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 249,
+       "end": 260,
+       "text": "clopidogrel",
+       "labels": [
+        "DRUG"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 261,
+       "end": 266,
+       "text": "75 mg",
+       "labels": [
+        "DOSE"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 267,
+       "end": 269,
+       "text": "OD",
+       "labels": [
+        "FREQUENCY"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 271,
+       "end": 283,
+       "text": "atorvastatin",
+       "labels": [
+        "DRUG"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 284,
+       "end": 289,
+       "text": "80 mg",
+       "labels": [
+        "DOSE"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 290,
+       "end": 292,
+       "text": "HS",
+       "labels": [
+        "FREQUENCY"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 297,
+       "end": 307,
+       "text": "metoprolol",
+       "labels": [
+        "DRUG"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 308,
+       "end": 313,
+       "text": "25 mg",
+       "labels": [
+        "DOSE"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 314,
+       "end": 316,
+       "text": "BD",
+       "labels": [
+        "FREQUENCY"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "data": {
+   "text": "Lakshmi Iyer, 34 F, G2P1 at 30 weeks, referred for high blood pressure. BP 150/100 mmHg. Urine protein 2+. Diagnosed with preeclampsia. Started labetalol 100 mg BD. No headache or visual disturbance. Contact 94480 55621."
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "value": {
+       "start": 0,
+       "end": 12,
+       "text": "Lakshmi Iyer",
+       "labels": [
+        "NAME"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 51,
+       "end": 70,
+       "text": "high blood pressure",
+       "labels": [
+        "PROBLEM"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 72,
+       "end": 74,
+       "text": "BP",
+       "labels": [
+        "TEST"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 89,
+       "end": 102,
+       "text": "Urine protein",
+       "labels": [
+        "TEST"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 122,
+       "end": 134,
+       "text": "preeclampsia",
+       "labels": [
+        "PROBLEM"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 144,
+       "end": 153,
+       "text": "labetalol",
+       "labels": [
+        "DRUG"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 154,
+       "end": 160,
+       "text": "100 mg",
+       "labels": [
+        "DOSE"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 161,
+       "end": 163,
+       "text": "BD",
+       "labels": [
+        "FREQUENCY"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 168,
+       "end": 176,
+       "text": "headache",
+       "labels": [
+        "PROBLEM"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 180,
+       "end": 198,
+       "text": "visual disturbance",
+       "labels": [
+        "PROBLEM"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 208,
+       "end": 219,
+       "text": "94480 55621",
+       "labels": [
+        "PHONE"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "data": {
+   "text": "Known case of type 2 diabetes mellitus on metformin 1000 mg BD. HbA1c 8.6%. Complains of tingling in both feet. Monofilament test showed reduced sensation. Diagnosis: diabetic peripheral neuropathy. Added pregabalin 75 mg HS. Father had diabetes."
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "value": {
+       "start": 14,
+       "end": 38,
+       "text": "type 2 diabetes mellitus",
+       "labels": [
+        "PROBLEM"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 42,
+       "end": 51,
+       "text": "metformin",
+       "labels": [
+        "DRUG"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 52,
+       "end": 59,
+       "text": "1000 mg",
+       "labels": [
+        "DOSE"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 60,
+       "end": 62,
+       "text": "BD",
+       "labels": [
+        "FREQUENCY"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 64,
+       "end": 69,
+       "text": "HbA1c",
+       "labels": [
+        "TEST"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 89,
+       "end": 110,
+       "text": "tingling in both feet",
+       "labels": [
+        "PROBLEM"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 112,
+       "end": 129,
+       "text": "Monofilament test",
+       "labels": [
+        "TEST"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 137,
+       "end": 154,
+       "text": "reduced sensation",
+       "labels": [
+        "PROBLEM"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 167,
+       "end": 197,
+       "text": "diabetic peripheral neuropathy",
+       "labels": [
+        "PROBLEM"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 205,
+       "end": 215,
+       "text": "pregabalin",
+       "labels": [
+        "DRUG"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 216,
+       "end": 221,
+       "text": "75 mg",
+       "labels": [
+        "DOSE"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 222,
+       "end": 224,
+       "text": "HS",
+       "labels": [
+        "FREQUENCY"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 237,
+       "end": 245,
+       "text": "diabetes",
+       "labels": [
+        "PROBLEM"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "data": {
+   "text": "Patient Mohammed Faiz, UHID 7781-0043, admitted on 03/09/2026 with dengue fever. Platelet count 42,000. NS1 antigen positive. Managed with IV fluids and paracetamol 650 mg TDS. No bleeding manifestations. Possible dengue warning signs monitored."
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "value": {
+       "start": 8,
+       "end": 21,
+       "text": "Mohammed Faiz",
+       "labels": [
+        "NAME"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 28,
+       "end": 37,
+       "text": "7781-0043",
+       "labels": [
+        "ID"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 51,
+       "end": 61,
+       "text": "03/09/2026",
+       "labels": [
+        "DATE"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 67,
+       "end": 79,
+       "text": "dengue fever",
+       "labels": [
+        "PROBLEM"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 81,
+       "end": 95,
+       "text": "Platelet count",
+       "labels": [
+        "TEST"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 104,
+       "end": 115,
+       "text": "NS1 antigen",
+       "labels": [
+        "TEST"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 139,
+       "end": 148,
+       "text": "IV fluids",
+       "labels": [
+        "DRUG"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 153,
+       "end": 164,
+       "text": "paracetamol",
+       "labels": [
+        "DRUG"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 165,
+       "end": 171,
+       "text": "650 mg",
+       "labels": [
+        "DOSE"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 172,
+       "end": 175,
+       "text": "TDS",
+       "labels": [
+        "FREQUENCY"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 180,
+       "end": 203,
+       "text": "bleeding manifestations",
+       "labels": [
+        "PROBLEM"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 214,
+       "end": 234,
+       "text": "dengue warning signs",
+       "labels": [
+        "PROBLEM"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "data": {
+   "text": "65 year old with COPD presented with breathlessness and wheeze. SpO2 88% on room air. ABG showed respiratory acidosis. Treated with nebulised salbutamol and ipratropium, IV hydrocortisone 100 mg Q8H. Discharged on tiotropium 18 mcg OD. Advised to stop smoking."
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "value": {
+       "start": 17,
+       "end": 21,
+       "text": "COPD",
+       "labels": [
+        "PROBLEM"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 37,
+       "end": 51,
+       "text": "breathlessness",
+       "labels": [
+        "PROBLEM"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 56,
+       "end": 62,
+       "text": "wheeze",
+       "labels": [
+        "PROBLEM"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 64,
+       "end": 68,
+       "text": "SpO2",
+       "labels": [
+        "TEST"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 86,
+       "end": 89,
+       "text": "ABG",
+       "labels": [
+        "TEST"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 97,
+       "end": 117,
+       "text": "respiratory acidosis",
+       "labels": [
+        "PROBLEM"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 142,
+       "end": 152,
+       "text": "salbutamol",
+       "labels": [
+        "DRUG"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 157,
+       "end": 168,
+       "text": "ipratropium",
+       "labels": [
+        "DRUG"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 173,
+       "end": 187,
+       "text": "hydrocortisone",
+       "labels": [
+        "DRUG"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 188,
+       "end": 194,
+       "text": "100 mg",
+       "labels": [
+        "DOSE"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 195,
+       "end": 198,
+       "text": "Q8H",
+       "labels": [
+        "FREQUENCY"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 214,
+       "end": 224,
+       "text": "tiotropium",
+       "labels": [
+        "DRUG"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 225,
+       "end": 231,
+       "text": "18 mcg",
+       "labels": [
+        "DOSE"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 232,
+       "end": 234,
+       "text": "OD",
+       "labels": [
+        "FREQUENCY"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "data": {
+   "text": "Priya Nair, 27 F, presented with fatigue and pallor. Hemoglobin 7.8 g/dL. Peripheral smear showed microcytic hypochromic picture. Serum ferritin low. Diagnosis iron deficiency anaemia. Started ferrous sulphate 200 mg OD and folic acid 5 mg OD. Rule out hypothyroidism: TSH normal."
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "value": {
+       "start": 0,
+       "end": 10,
+       "text": "Priya Nair",
+       "labels": [
+        "NAME"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 33,
+       "end": 40,
+       "text": "fatigue",
+       "labels": [
+        "PROBLEM"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 45,
+       "end": 51,
+       "text": "pallor",
+       "labels": [
+        "PROBLEM"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 53,
+       "end": 63,
+       "text": "Hemoglobin",
+       "labels": [
+        "TEST"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 74,
+       "end": 90,
+       "text": "Peripheral smear",
+       "labels": [
+        "TEST"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 98,
+       "end": 128,
+       "text": "microcytic hypochromic picture",
+       "labels": [
+        "PROBLEM"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 130,
+       "end": 144,
+       "text": "Serum ferritin",
+       "labels": [
+        "TEST"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 160,
+       "end": 183,
+       "text": "iron deficiency anaemia",
+       "labels": [
+        "PROBLEM"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 193,
+       "end": 209,
+       "text": "ferrous sulphate",
+       "labels": [
+        "DRUG"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 210,
+       "end": 216,
+       "text": "200 mg",
+       "labels": [
+        "DOSE"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 217,
+       "end": 219,
+       "text": "OD",
+       "labels": [
+        "FREQUENCY"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 224,
+       "end": 234,
+       "text": "folic acid",
+       "labels": [
+        "DRUG"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 235,
+       "end": 239,
+       "text": "5 mg",
+       "labels": [
+        "DOSE"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 240,
+       "end": 242,
+       "text": "OD",
+       "labels": [
+        "FREQUENCY"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 253,
+       "end": 267,
+       "text": "hypothyroidism",
+       "labels": [
+        "PROBLEM"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 269,
+       "end": 272,
+       "text": "TSH",
+       "labels": [
+        "TEST"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "data": {
+   "text": "Elderly male with history of stroke presented with sudden right sided weakness. CT brain ruled out haemorrhage. MRI confirmed acute ischemic infarct. Thrombolysis not given as outside window. Started aspirin 150 mg OD and atorvastatin 40 mg HS. Physiotherapy advised."
+  },
+  "annotations": [
+   {
+    "result": [
+     {
+      "value": {
+       "start": 29,
+       "end": 35,
+       "text": "stroke",
+       "labels": [
+        "PROBLEM"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 58,
+       "end": 78,
+       "text": "right sided weakness",
+       "labels": [
+        "PROBLEM"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 80,
+       "end": 88,
+       "text": "CT brain",
+       "labels": [
+        "TEST"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 99,
+       "end": 110,
+       "text": "haemorrhage",
+       "labels": [
+        "PROBLEM"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 112,
+       "end": 115,
+       "text": "MRI",
+       "labels": [
+        "TEST"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 126,
+       "end": 148,
+       "text": "acute ischemic infarct",
+       "labels": [
+        "PROBLEM"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 150,
+       "end": 162,
+       "text": "Thrombolysis",
+       "labels": [
+        "PROCEDURE"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 200,
+       "end": 207,
+       "text": "aspirin",
+       "labels": [
+        "DRUG"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 208,
+       "end": 214,
+       "text": "150 mg",
+       "labels": [
+        "DOSE"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 215,
+       "end": 217,
+       "text": "OD",
+       "labels": [
+        "FREQUENCY"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 222,
+       "end": 234,
+       "text": "atorvastatin",
+       "labels": [
+        "DRUG"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 235,
+       "end": 240,
+       "text": "40 mg",
+       "labels": [
+        "DOSE"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 241,
+       "end": 243,
+       "text": "HS",
+       "labels": [
+        "FREQUENCY"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     },
+     {
+      "value": {
+       "start": 245,
+       "end": 258,
+       "text": "Physiotherapy",
+       "labels": [
+        "PROCEDURE"
+       ]
+      },
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels"
+     }
+    ]
+   }
+  ]
+ }
+]

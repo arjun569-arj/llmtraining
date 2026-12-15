@@ -1,0 +1,29 @@
+Example Health Plan
+Summary of Benefits and Coverage: What this Plan Covers & What You Pay for Covered Services
+Group: Oak Hollow County
+Plan: Gold EPO 1500 (EPO)
+Coverage period: 01/01/2025 - 12/31/2025
+
+Important Questions | Answers | Why This Matters
+What is the overall deductible? | $1,500 individual / $3,000 family for network providers; out-of-network care is not covered. The individual deductible is embedded within the family deductible. | Generally, you must pay all of the costs from providers up to the deductible amount before this plan begins to pay.
+What is the out-of-pocket limit for this plan? | $5,000 individual / $10,000 family for network providers. | The out-of-pocket limit is the most you could pay in a year for covered services.
+What is your coinsurance after the deductible? | 0% for network providers; out-of-network care is not covered. | 
+
+Common Medical Event | Services You May Need | Network Provider (You will pay the least) | Out-of-Network Provider (You will pay the most) | Limitations, Exceptions, & Other Important Information
+If you visit a health care provider's office or clinic | Primary care visit to treat an injury or illness | $40 copay per visit, deductible does not apply | Not covered | —
+ | Specialist visit | $80 copay per visit; deductible does not apply | Not covered | —
+If you need immediate medical attention | Urgent care | $60 copay per visit (deductible waived) | Not covered | None
+ | Emergency room care | $400 copay/visit (after deductible) | Not covered | None
+If you have a hospital stay | Facility fee (e.g., hospital room) | 0% coinsurance, deductible applies | Not covered | Must be pre-certified; benefits may be reduced without prior authorization.
+If you have outpatient surgery | Outpatient surgery facility fee | $350 copay per visit, deductible applies | Not covered | Must be pre-certified; benefits may be reduced without prior authorization.
+If you have a test | Imaging (CT/PET scans, MRIs) | $150 copay (after deductible) | Not covered | Must be pre-certified; benefits may be reduced without prior authorization.
+ | Diagnostic test (x-ray, blood work) | $0 copay | Not covered | None
+If you need mental health or substance abuse services | Outpatient mental health services | $40 copay (deductible waived) | Not covered | None
+If you need help recovering or have other special health needs | Rehabilitation services (physical therapy) | $50 copay/visit; deductible does not apply | Not covered | Limited to 40 visits per year.
+ | Chiropractic care | $30 copay/visit (deductible waived) | Not covered | Limited to 30 visits per year.
+If you need drugs to treat your illness or condition | Generic drugs (Tier 1) | $10 copay/fill; deductible does not apply | Not covered | None
+ | Preferred brand drugs (Tier 2) | $50 copay/fill (deductible waived) | Not covered | None
+
+EMPLOYER RIDER - OAK HOLLOW COUNTY
+Notwithstanding anything to the contrary in the Schedule of Benefits above, the following provisions apply to members of this group:
+- Spinal manipulation (chiropractic): the annual visit limit is increased to 36 visits.

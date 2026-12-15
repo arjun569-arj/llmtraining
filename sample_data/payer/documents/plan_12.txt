@@ -1,0 +1,32 @@
+Example Health Plan
+SCHEDULE OF BENEFITS
+Group: Riverbend Foods
+Plan: Gold HMO 1500 (HMO)
+Coverage period: 01/01/2027 - 12/31/2027
+
+PLAN PROVISIONS
+Product type ........ HMO
+Calendar year deductible (in-network) ........ $1,500 per person / $3,000 per family (embedded)
+Out-of-pocket maximum (in-network) ........ $8,000 / $16,000
+Plan coinsurance ........ Member pays 10% in-network; no out-of-network benefits
+
+COVERED SERVICES (in-network member cost share)
+Primary Care Physician office visit ........ $15 copay per visit (deductible waived)
+Specialist office visit ........ $80 copay per visit; deductible does not apply
+Urgent care center visit ........ $60 copay/visit
+Emergency room services ........ $200 copay per visit (deductible waived)
+Inpatient hospital services ........ $750 copay/visit after deductible [Must be pre-certified; benefits may be reduced without prior authorization.]
+Outpatient surgical services ........ 10% coinsurance after deductible [Prior authorization required.]
+Advanced imaging (MRI, CT, PET) ........ $150 copay, deductible applies [Preauthorization is required.]
+Laboratory services ........ Covered in full with no copay, deductible does not apply
+Behavioral health office visit ........ $15 copay (deductible waived)
+Outpatient physical therapy ........ $40 copay [Must be pre-certified; benefits may be reduced without prior authorization. Coverage is limited to 60 visits per calendar year.]
+Spinal manipulation (chiropractic) ........ $50 copay per visit (deductible waived) [20 visit annual maximum.]
+Tier 1 generic prescription drugs ........ $10 copay (deductible waived)
+Tier 2 preferred brand drugs ........ $50 copay per prescription (deductible waived)
+
+Out-of-network services: not covered except emergencies.
+
+EMPLOYER RIDER - RIVERBEND FOODS
+Notwithstanding anything to the contrary in the Schedule of Benefits above, the following provisions apply to members of this group:
+- Specialist office visit: the copay is $70 per visit (replaces $80).

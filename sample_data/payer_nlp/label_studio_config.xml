@@ -1,0 +1,17 @@
+<!-- Label Studio: Settings > Labeling Interface > Code. Paste this, then import payer_ner_starter_labelstudio.json.
+     Export as JSON when done and upload the export in 7 · Clinical NLP > Train > Your files. -->
+<View>
+  <Labels name="label" toName="text">
+    <Label value="SERVICE" background="#2B6CB0"/>
+    <Label value="AMOUNT" background="#0F7C78"/>
+    <Label value="COST_TYPE" background="#38A169"/>
+    <Label value="ACCUMULATOR" background="#805AD5"/>
+    <Label value="DEDUCTIBLE_RULE" background="#D69E2E"/>
+    <Label value="PRIOR_AUTH" background="#C53030"/>
+    <Label value="LIMIT" background="#DD6B20"/>
+    <Label value="NETWORK" background="#4A5568"/>
+    <Label value="COVERAGE_LEVEL" background="#B83280"/>
+    <Label value="PLAN_TYPE" background="#2C7A7B"/>
+  </Labels>
+  <Text name="text" value="$text"/>
+</View>

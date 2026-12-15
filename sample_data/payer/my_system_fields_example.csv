@@ -1,0 +1,7 @@
+key,label,category,type,allowed,pattern,required,help
+PLAN_NAME,Plan name,Plan,text,,,yes,
+PRODUCT,Product type,Plan,enum,HMO|PPO|EPO,,yes,
+DED_IND_IN,Deductible individual in-network,Deductible,money,,,yes,
+PCP_COPAY,Primary care copay,Copays,money,,,,Empty when coinsurance applies
+PCP_PA,Primary care prior authorization,Prior authorization,bool,,,yes,
+SL_PCP,Primary care service line,Service lines,code,,^C\d{3}-D[01]$,yes,Copay code

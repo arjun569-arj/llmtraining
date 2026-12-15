@@ -1,0 +1,30 @@
+Example Health Plan
+SCHEDULE OF BENEFITS
+Group: Northgate Credit Union
+Plan: Bronze PPO 2000 (PPO)
+Coverage period: 01/01/2027 - 12/31/2027
+
+PLAN PROVISIONS
+Product type ........ PPO
+Calendar year deductible (in-network) ........ $2,000 per person / $4,000 per family (embedded)
+Calendar year deductible (out-of-network) ........ $4,000 per person / $8,000 per family
+Out-of-pocket maximum (in-network) ........ $6,500 / $13,000
+Out-of-pocket maximum (out-of-network) ........ $13,000 / $26,000
+Plan coinsurance ........ Member pays 20% in-network, 50% out-of-network
+
+COVERED SERVICES (in-network member cost share)
+Primary Care Physician office visit ........ $10 copay per visit
+Specialist office visit ........ $75 copay (deductible waived)
+Urgent care center visit ........ $60 copay, deductible does not apply
+Emergency room services ........ $250 copay per visit
+Inpatient hospital services ........ 20% coinsurance after deductible [Preauthorization is required.]
+Outpatient surgical services ........ 20% coinsurance (after deductible) [Prior authorization required.]
+Advanced imaging (MRI, CT, PET) ........ 20% coinsurance (deductible waived) [Must be pre-certified; benefits may be reduced without prior authorization.]
+Laboratory services ........ $20 copay per visit, deductible does not apply
+Behavioral health office visit ........ $10 copay per visit, deductible does not apply
+Outpatient physical therapy ........ $50 copay, deductible does not apply [Prior authorization required. Limited to 25 visits per year.]
+Spinal manipulation (chiropractic) ........ $30 copay per visit (deductible waived) [Coverage is limited to 20 visits per calendar year.]
+Tier 1 generic prescription drugs ........ $20 copay, deductible does not apply
+Tier 2 preferred brand drugs ........ $60 copay/fill
+
+Out-of-network services: member pays 50% coinsurance after the out-of-network deductible.

@@ -1,0 +1,18 @@
+Example Health Plan
+Benefit Summary
+Group: Granite Peak Engineering
+Plan: Silver HMO 250 (HMO)
+Coverage period: 01/01/2026 - 12/31/2026
+
+
+This HMO plan for Granite Peak Engineering has the following cost sharing. Deductible: $250 individual / $500 family for network providers; out-of-network care is not covered. The individual deductible is embedded within the family deductible. Out-of-pocket maximum: $3,000 individual / $6,000 family for network providers. After the deductible, members pay 20% coinsurance for covered network services; services from out-of-network providers are not covered except emergencies.
+
+Tests. Lab and blood work: Covered in full with no copay, deductible does not apply. High-tech imaging: $250 copay/visit after deductible. Prior authorization required.
+
+Therapy. Physical therapy: $60 copay/visit, deductible does not apply. 30 visit annual maximum. Chiropractic services: $40 copay per visit, deductible does not apply. Limited to 15 visits per year.
+
+Pharmacy. Generic drugs: $15 copay; deductible does not apply. Preferred brand drugs: $40 copay, deductible does not apply.
+
+Doctor visits. Office visit, primary care provider: $20 copay/visit. Office visit, specialist: $60 copay (deductible waived). Mental health and substance use outpatient visit: $20 copay per visit (deductible waived). Urgent care facility: $75 copay per visit (deductible waived).
+
+Hospital and emergency care. Hospital emergency room visit: $250 copay, deductible applies. Inpatient admission (facility): 20% coinsurance, deductible applies. Must be pre-certified; benefits may be reduced without prior authorization. Ambulatory surgery center: 20% coinsurance (after deductible). Preauthorization is required.

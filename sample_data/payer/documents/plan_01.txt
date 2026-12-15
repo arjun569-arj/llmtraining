@@ -1,0 +1,30 @@
+Example Health Plan
+SCHEDULE OF BENEFITS
+Group: Willow Lane Senior Living
+Plan: Bronze PPO 750 (PPO)
+Coverage period: 01/01/2026 - 12/31/2026
+
+PLAN PROVISIONS
+Product type ........ PPO
+Calendar year deductible (in-network) ........ $750 per person / $1,500 per family (embedded)
+Calendar year deductible (out-of-network) ........ $1,500 per person / $3,000 per family
+Out-of-pocket maximum (in-network) ........ $8,000 / $16,000
+Out-of-pocket maximum (out-of-network) ........ $16,000 / $32,000
+Plan coinsurance ........ Member pays 30% in-network, 40% out-of-network
+
+COVERED SERVICES (in-network member cost share)
+Primary Care Physician office visit ........ $10 copay, deductible does not apply
+Specialist office visit ........ $50 copay/visit, deductible does not apply
+Urgent care center visit ........ $50 copay per visit
+Emergency room services ........ $300 copay per visit (after deductible)
+Inpatient hospital services ........ $500 copay per visit after deductible [Must be pre-certified; benefits may be reduced without prior authorization.]
+Outpatient surgical services ........ 30% coinsurance (after deductible) [Prior authorization required.]
+Advanced imaging (MRI, CT, PET) ........ 30% coinsurance, deductible applies
+Laboratory services ........ $10 copay/visit, deductible does not apply
+Behavioral health office visit ........ $10 copay/visit
+Outpatient physical therapy ........ $60 copay/visit; deductible does not apply [60 visit annual maximum.]
+Spinal manipulation (chiropractic) ........ $50 copay (deductible waived) [12 visit annual maximum.]
+Tier 1 generic prescription drugs ........ $15 copay/fill; deductible does not apply
+Tier 2 preferred brand drugs ........ $30 copay/fill
+
+Out-of-network services: member pays 40% coinsurance after the out-of-network deductible.

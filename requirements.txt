@@ -1,0 +1,11 @@
+torch>=2.4
+transformers>=4.56
+peft>=0.13
+datasets>=3.0
+accelerate>=1.0
+gradio>=6.0
+pandas
+pypdf>=4.0
+python-docx>=1.1
+# 4-bit QLoRA on NVIDIA GPUs (Linux, Windows, Colab). Not used on macOS.
+bitsandbytes>=0.46; sys_platform != "darwin"   # 0.46+ includes Blackwell (RTX 50xx, B200)
